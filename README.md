@@ -1,4 +1,4 @@
-# SIPAM - Sistem Informasi Pengaduan dan Aspirasi Masyarakat
+SIPAM - Sistem Informasi Pengaduan dan Aspirasi Masyarakat
 
 Aplikasi web pelayanan publik berbasis **Laravel** dan **MySQL** yang dirancang untuk pemerintah kabupaten/kota dalam mengelola pengaduan fasilitas umum, keluhan masyarakat, serta aspirasi pembangunan daerah secara cepat, transparan, dan akuntabel.
 
@@ -6,7 +6,7 @@ Aplikasi ini dikembangkan untuk kebutuhan **Project Perkuliahan Pemrograman Web*
 
 ---
 
-## 📌 1. Teknologi yang Digunakan
+ 1. Teknologi yang Digunakan
 
 - **Backend**: Laravel 11 (PHP 8.2+)
 - **Database**: MySQL / MariaDB (XAMPP) via Laravel Migration & Eloquent ORM
@@ -18,7 +18,7 @@ Aplikasi ini dikembangkan untuk kebutuhan **Project Perkuliahan Pemrograman Web*
 
 ---
 
-## 👥 2. Tiga (3) Role Pengguna
+##2. Tiga (3) Role Pengguna
 
 ### 1. **Administrator**
 - Login ke sistem.
@@ -54,7 +54,7 @@ Aplikasi ini dikembangkan untuk kebutuhan **Project Perkuliahan Pemrograman Web*
 
 ---
 
-## 🚀 3. Fitur Utama Aplikasi
+## 3. Fitur Utama Aplikasi
 
 1. **Halaman Utama (Landing Page)**:
    - Identitas nama dan logo SIPAM.
@@ -89,7 +89,7 @@ Aplikasi ini dikembangkan untuk kebutuhan **Project Perkuliahan Pemrograman Web*
 
 ---
 
-## 🗄️ 4. Struktur Database MySQL
+## 4. Struktur Database MySQL
 
 Database relasional dirancang menggunakan **Laravel Migration** dengan *foreign key constraints*:
 
@@ -103,7 +103,7 @@ Database relasional dirancang menggunakan **Laravel Migration** dengan *foreign 
 
 ---
 
-## 🔑 5. Akun Demo untuk Pengujian / Dosen Penguji
+## 5. Akun Demo untuk Pengujian / Dosen Penguji
 
 Tersedia akun demo yang telah terdaftar melalui database seeder:
 
@@ -116,11 +116,11 @@ Tersedia akun demo yang telah terdaftar melalui database seeder:
 | **Masyarakat** | Ahmad Hidayat | `masyarakat@sipam.go.id` | `password` | Warga masyarakat (KTP terverifikasi) |
 | **Masyarakat** | Dewi Lestari | `dewi@gmail.com` | `password` | Warga masyarakat |
 
-> 💡 **Fitur Cepat:** Pada halaman login, tersedia tombol **"Akun Demo Cepat"** untuk mengisi email dan kata sandi secara otomatis dalam 1 kali klik.
+> **Fitur Cepat:** Pada halaman login, tersedia tombol **"Akun Demo Cepat"** untuk mengisi email dan kata sandi secara otomatis dalam 1 kali klik.
 
 ---
 
-## ⚙️ 6. Cara Instalasi & Menjalankan Aplikasi
+##  6. Cara Instalasi & Menjalankan Aplikasi
 
 ### Persyaratan Sistem:
 - PHP >= 8.2 (dengan ekstensi `pdo_mysql`, `fileinfo`, `gd`, `zip`, `mbstring` aktif)
@@ -183,7 +183,7 @@ Tersedia akun demo yang telah terdaftar melalui database seeder:
 
 ---
 
-## 🧪 7. Pengujian Fitur (Testing)
+##  7. Pengujian Fitur (Testing)
 
 Aplikasi telah dilengkapi unit & feature testing otomatis untuk memverifikasi keamanan hak akses role, alur pengaduan, nomor tiket otomatis, dan aturan penyelesaian:
 
@@ -193,7 +193,7 @@ php artisan test --filter=SipamTest
 
 ---
 
-## 📁 8. Keamanan Aplikasi
+##  8. Keamanan Aplikasi
 
 - **Role-Based Access Control (RBAC)**: Middleware `RoleMiddleware` membatasi akses URL secara ketat sesuai role.
 - **Isolasi Data Pengguna**: Warga masyarakat hanya dapat melihat pengaduan miliknya sendiri, dan petugas hanya dapat mengelola pengaduan yang ditugaskan kepadanya.
